@@ -1,0 +1,22 @@
+# After the final out: the box score, and Haldane's card, front and back.
+seed 2026
+seat home
+at end
+shot final 100x30
+key b
+shot box 100x30
+key Down
+key Down
+key Down
+key Down
+key Down
+key Down
+key Down
+key Enter
+shot card-front 100x30
+key f
+shot card-back 100x30
+# The box score again, in Star Shell, a light theme.
+key Esc
+theme Star Shell
+shot box-light 100x30

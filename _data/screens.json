@@ -1,0 +1,110 @@
+[
+  {
+    "name": "hero",
+    "frame": "hero",
+    "alt": "The radio screen in the bottom of the 8th, the Calder's Reach Comets at the Meridian Station Riveters. Across the top, the line score: Comets 9, Riveters 7. The Call window ends with Villanueva's double to center, two runs in, then Sasaki striking out and Cauich singling to left to score Villanueva. Beside it, the Situation window: two out, a runner on first. Under it, the Matchup window: Kenji Eriksen, 2 for 4 today, against E. Sandhu, 20 pitches.",
+    "caption": "The radio, at 100 by 30: the bottom of the 8th, and the Riveters two runs back."
+  },
+  {
+    "name": "radio-80",
+    "frame": "radio-80",
+    "alt": "The same moment at 80 columns by 24 rows: the line score, the Call window with Cauich's single to left that scores Villanueva, and the Situation and Matchup windows narrowed beside it.",
+    "caption": "The same moment at 80 by 24, the smallest screen the game plays on."
+  },
+  {
+    "name": "webcast",
+    "frame": "webcast",
+    "alt": "The webcast view of the same moment: the batter's column on the left, Kenji Eriksen, bats right, 2 for 4 today, with Yuna Cauich on first; the field in the middle, drawn as a diamond with the Comets' fielders named at their positions and Cauich's base filled; the pitcher's column on the right, E. Sandhu, 20 pitches, the count 0 and 0 and two out. Under it, the last lines of the call.",
+    "caption": "<kbd>v</kbd> turns the radio into the webcast: the field, the batter and the pitcher."
+  },
+  {
+    "name": "dugout",
+    "frame": "dugout",
+    "alt": "The dugout page. On the left, your club, the Meridian Station Riveters: Mukherjee on the mound, 22 pitches, Spent; the infield normal; four on the bench by number and position; the bullpen, Abernathy Ready as the closer and Yamada and Adeyemi Cold as setup; and the five pitchers out of the game. On the right, the Calder's Reach Comets: Sandhu on the mound, 20 pitches; Faleolo warming as their closer.",
+    "caption": "<kbd>d</kbd> opens the dugout: who is on the mound and how tired, the bench, and who is warming."
+  },
+  {
+    "name": "bench",
+    "frame": "bench",
+    "alt": "The radio at 80 by 24 with the bench line open at the foot: a colon, then the words warm Yamada, typed and not yet sent. Under it the line's keys: Enter sends, Esc closes, the arrows edit and recall.",
+    "caption": "The bench line takes orders in words. Here a reliever is about to start warming."
+  },
+  {
+    "name": "help",
+    "frame": "help",
+    "crop": [
+      0,
+      0,
+      100,
+      28
+    ],
+    "alt": "The help window, listing the orders and the keys: pinch, run, field, warm and sit, bring, ibb, steal, bunt, bunt hit, squeeze, hit and run, hold on, infield in, depth dp, a uniform number to tell two players apart, look, time, log, and the keys s, F2, d, a, n and f, each with one line on what it does.",
+    "caption": "<kbd>?</kbd> lists every order and key, with <kbd>h</kbd> for the whole manual."
+  },
+  {
+    "name": "box",
+    "frame": "box",
+    "alt": "The box score after the final out, Comets 9, Riveters 7. For each club, the batters with at-bats, runs, hits, runs batted in, walks, strikeouts and steals, then a line of double plays, errors, steals, ball-strike challenges made and overturned, and men left on base; under them the pitchers with innings, hits, runs, earned runs, walks, strikeouts, home runs and pitches and strikes: Zielinski the winner, Huaman the loser, Faleolo the save.",
+    "caption": "<kbd>b</kbd> after the final out: the box score, with the official scorer's earned runs and decisions."
+  },
+  {
+    "name": "card-front",
+    "frame": "card-front",
+    "crop": [
+      30,
+      8,
+      70,
+      25
+    ],
+    "alt": "The front of a player's card: Calder's Reach Comets, the number 45 in large figures, Vikram Haldane, left field, from Drift Station.",
+    "caption": "<kbd>Enter</kbd> on a row opens the player's card."
+  },
+  {
+    "name": "card-back",
+    "frame": "card-back",
+    "crop": [
+      0,
+      5,
+      100,
+      15
+    ],
+    "alt": "The back of Vikram Haldane's card: CAL, number 45, left field; age 28, bats left, throws right, from Drift Station. Today: 5 plate appearances, 5 at-bats, 1 run, 3 hits, 1 home run, 2 runs batted in, 1 steal. Last season, 3129, the Comets 95 and 67: 150 games, 594 plate appearances, 155 hits, 25 doubles, 8 triples, 23 home runs, 93 runs batted in, 19 steals; .273, .301, .467, an OPS of .768.",
+    "caption": "<kbd>f</kbd> turns it over: today's line, and a whole last season, simulated."
+  },
+  {
+    "name": "options",
+    "frame": "options",
+    "crop": [
+      0,
+      0,
+      100,
+      13
+    ],
+    "alt": "The Options page: the theme, Under the Lights, the default; Nerd Font icons off; the bell off; colours 24-bit; speech off; voice speed 0; voice pitch 0. Beside the rows, a few lines on the chosen one, the theme.",
+    "caption": "The <kbd>q</kbd> menu's Options page. Every choice is kept for later games."
+  },
+  {
+    "name": "box-light",
+    "frame": "box-light",
+    "alt": "The same box score in Star Shell, a light theme: dark ink on a warm parchment ground.",
+    "caption": "Star Shell, one of the light themes, for a bright room."
+  },
+  {
+    "name": "webcast-retro",
+    "frame": "webcast-retro",
+    "alt": "The webcast in Breadbin, a home computer's colours: light blue text on a deep blue-violet ground, the field drawn as before.",
+    "caption": "Breadbin, after a home computer many of us grew up on."
+  },
+  {
+    "name": "social",
+    "frame": "hero",
+    "crop": [
+      0,
+      0,
+      100,
+      17
+    ],
+    "hidden": true,
+    "alt": "The top of the radio screen in the bottom of the 8th: the line score, Comets 9, Riveters 7, and the first lines of the call."
+  }
+]

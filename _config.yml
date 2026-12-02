@@ -1,0 +1,25 @@
+title: Night Game
+# The tagline, and the only copy of it: the page titles, the home page and
+# the link previews all read it from here. The game has no tagline of its
+# own yet; when it gets one, make the two agree.
+description: Every game is a night game.
+url: https://night-game.org
+# No theme: the site draws its own console (assets/css/site.css), in
+# Night Game's Under the Lights colours, read from _data/tokens.json at
+# the build.
+exclude:
+  - README.md
+  - LICENSE
+  - scripts
+  - Gemfile
+  - Gemfile.lock
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+  # The records are the game's own files, served as the game wrote them.
+  - scope:
+      path: "records"
+    values:
+      layout: null

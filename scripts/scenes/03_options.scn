@@ -1,0 +1,8 @@
+# The q menu's Options page, early in the game.
+seed 2026
+seat home
+at 120
+key q
+shot menu 80x24
+key 3
+shot options 100x30

@@ -1,0 +1,26 @@
+# The bottom of the 8th, seed 2026: Villanueva's double brings two home,
+# 9-6 Calder's Reach, and you manage Meridian Station.
+seed 2026
+seat home
+at 370
+shot hero 100x30
+shot radio-80 80x24
+key v
+shot webcast 100x30
+key v
+key d
+shot dugout 100x30
+key d
+# The webcast in the Commodore 64's colours.
+theme Breadbin
+key v
+shot webcast-retro 100x30
+key v
+theme Under the Lights
+# An order typed on the bench line, not yet sent.
+key :
+type warm Yamada
+shot bench 80x24
+key Esc
+key ?
+shot help 100x30

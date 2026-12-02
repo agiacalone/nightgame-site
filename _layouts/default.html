@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.url == "/" %}{% assign heading = site.title | append: " · " | append: site.description %}{% else %}{% assign heading = page.title | default: site.title | append: " · " | append: site.title %}{% endif %}
+  <title>{{ heading }}</title>
+  <meta name="description" content="{{ page.summary | default: site.description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ heading }}">
+  <meta property="og:description" content="{{ site.description }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/social.png' | absolute_url }}">
+  <meta property="og:image:alt" content="Night Game's radio screen in the bottom of the 8th: the line score, the call, the bases and the matchup, in navy, chalk and infield dirt.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="{{ site.data.tokens['under-the-lights'].bg['$value'].hex }}">
+  <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="preload" href="{{ '/assets/fonts/JetBrainsMono-Regular.otf' | relative_url }}" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the game notes</a>
+  <div class="console">
+    <header class="bar">
+      <a class="mark" href="{{ '/' | relative_url }}">NIGHT GAME</a>
+      <nav aria-label="Papers">
+        <a href="{{ '/manual.html' | relative_url }}"><kbd>F1</kbd> manual</a>
+        <a href="{{ '/#records' | relative_url }}"><kbd>c</kbd> the cards</a>
+        <a href="{{ '/roadmap.html' | relative_url }}"><kbd>r</kbd> roadmap</a>
+        <a href="{{ '/accessibility.html' | relative_url }}"><kbd>a</kbd> accessibility</a>
+        <a href="{{ '/licence.html' | relative_url }}"><kbd>t</kbd> terms</a>
+      </nav>
+    </header>
+    <main id="main" class="{% if page.url == '/' %}home{% else %}paper{% endif %}">
+      {{ content }}
+    </main>
+    <footer class="foot">
+      <p>Written up in the press box, by order of <a href="https://github.com/agiacalone">RADM A. Giacalone</a>, COMGHOSTFLT. Night Game is set in the universe of <a href="https://ghost-boat.com">Ghost Boat</a>.</p>
+      <p>Correspondence: <a href="mailto:command@ghost-boat.net">command@ghost-boat.net</a>.</p>
+    </footer>
+  </div>
+  <script>
+    // GitHub's callouts (> [!IMPORTANT]) in the papers: drop the marker and
+    // let the frame say it.
+    document.querySelectorAll('.paper blockquote > p:first-child').forEach(function (p) {
+      var m = p.innerHTML.match(/^\s*\[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]\s*/);
+      if (!m) return;
+      p.innerHTML = p.innerHTML.slice(m[0].length);
+      p.parentNode.classList.add('callout', m[1].toLowerCase());
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{%- comment -%}One of the game's screens, by name: its frame as text
+(_includes/screens/NAME.html, from scripts/screens.py) and its caption
+from _data/screens.json.{%- endcomment -%}
+{%- assign s = site.data.screens | where: "name", include.name | first -%}
+{%- capture path %}screens/{{ include.name }}.html{% endcapture -%}
+<figure class="shot">
+{% include {{ path }} %}<figcaption>{{ s.caption }}</figcaption>
+</figure>

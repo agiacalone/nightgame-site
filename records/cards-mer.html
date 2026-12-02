@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="Night Game">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meridian Station Riveters, 3129: cards</title>
+<style>
+:root {
+  --bg: #0a1726;
+  --label: #a8875c;
+  --value: #f3efe4;
+  --faint: #5d7183;
+  --frame: #1f4d36;
+  --red: #e8494b;
+  --blue: #4fa8ff;
+  --caution: #ffd827;
+  --accent: #4fd1c5;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+:root {
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua",
+    "URW Palladio L", P052, Georgia, serif;
+  --mono: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas,
+    "DejaVu Sans Mono", monospace;
+}
+body {
+  margin: 0;
+  padding: 28px 16px 48px;
+  background: var(--bg);
+  color: var(--value);
+  font-family: var(--serif);
+  line-height: 1.5;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+main { max-width: 46rem; margin: 0 auto; }
+h1, h2, h3 { color: var(--label); line-height: 1.2; font-weight: 600; }
+h1 { font-size: 1.75rem; margin: 0 0 8px; }
+h2 { font-size: 1.25rem; margin: 32px 0 8px; }
+p { margin: 0 0 12px; }
+.faint { color: var(--faint); }
+.table-wrap { overflow-x: auto; max-width: 100%; margin: 0 0 24px; }
+table { border-collapse: collapse; font-family: var(--mono); font-size: 0.9rem; }
+caption { text-align: left; color: var(--label); font-family: var(--serif); font-weight: 600; padding: 0 0 6px; }
+th, td { padding: 4px 10px; border-bottom: 1px solid var(--frame); text-align: left; }
+th { color: var(--label); font-weight: 600; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+@media print {
+  body { padding: 0; }
+  .table-wrap { overflow: visible; }
+}
+:root {
+  --club: #7ee08f;
+}
+
+body {
+  background: color-mix(in srgb, var(--bg) 72%, #000);
+  line-height: normal;
+  print-color-adjust: economy;
+  -webkit-print-color-adjust: economy;
+}
+main { max-width: none; margin: 0; }
+h1, h2, h3 { color: inherit; }
+.intro { max-width: 34rem; margin: 0 0 32px; }
+.intro h1 { font-size: 1.75rem; font-weight: 600; line-height: 1.2; margin: 0 0 8px; }
+.intro p { color: var(--label); font-size: 1rem; line-height: 1.55; margin: 0; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 6.4in), 1fr));
+  gap: 40px 48px;
+}
+.pair { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px; }
+.card {
+  container-type: inline-size;
+  color: var(--value);
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+  break-inside: avoid;
+}
+.front, .back { --u: 1cqi; }
+.front { width: min(2.5in, 100%); aspect-ratio: 5 / 7; }
+.back { width: min(3.5in, 100%); aspect-ratio: 7 / 5; }
+.face {
+  height: 100%;
+  border-radius: calc(3.5 * var(--u));
+  background: var(--bg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.card h2, .card h3, .card p { margin: 0; }
+
+/* The front: a frame in the club's colour around a scoreboard panel. */
+.front .face {
+  border: calc(1.8 * var(--u)) solid var(--club);
+  padding: calc(4 * var(--u)) calc(5 * var(--u)) calc(5 * var(--u));
+  gap: calc(4 * var(--u));
+}
+.front .club {
+  color: var(--label);
+  font-style: italic;
+  font-size: calc(6.4 * var(--u));
+  line-height: 1.2;
+  text-align: center;
+}
+.board {
+  position: relative;
+  flex: 1;
+  border-radius: calc(2 * var(--u));
+  background-color: color-mix(in srgb, var(--bg) 55%, #000);
+  background-image: radial-gradient(circle,
+    color-mix(in srgb, var(--frame) 70%, var(--bg)) 0 30%, transparent 36%);
+  background-size: calc(3.2 * var(--u)) calc(3.2 * var(--u));
+  box-shadow: inset 0 0 0 calc(0.6 * var(--u)) color-mix(in srgb, var(--frame) 60%, #000);
+}
+.lit {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--club);
+  font-family: var(--mono);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-size: calc(58 * var(--u));
+}
+.lit.d3 { font-size: calc(40 * var(--u)); }
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .lit {
+    color: transparent;
+    background-image: radial-gradient(circle,
+      var(--value) 0 9%, var(--club) 20% 34%, transparent 40%);
+    background-size: calc(3.2 * var(--u)) calc(3.2 * var(--u));
+    -webkit-background-clip: text;
+    background-clip: text;
+    filter: drop-shadow(0 0 calc(0.9 * var(--u)) var(--club));
+  }
+}
+.banner {
+  margin: 0 calc(-5 * var(--u));
+  padding: calc(2.2 * var(--u)) calc(5 * var(--u)) calc(2.6 * var(--u));
+  background: var(--club);
+  color: var(--bg);
+  font-size: calc(9 * var(--u));
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: center;
+}
+.banner.long { font-size: calc(7.6 * var(--u)); }
+.banner.longer { font-size: calc(6.4 * var(--u)); }
+.front .pos {
+  color: var(--value);
+  font-size: calc(6 * var(--u));
+  text-align: center;
+  margin-top: calc(-1 * var(--u));
+}
+
+/* The back: landscape, as real card backs are. */
+.back .face {
+  border: calc(1.2 * var(--u)) solid var(--frame);
+  padding: calc(3.2 * var(--u)) calc(4 * var(--u));
+  gap: calc(1.8 * var(--u));
+}
+.back header {
+  display: flex;
+  align-items: baseline;
+  gap: calc(2.4 * var(--u));
+  padding-bottom: calc(1.6 * var(--u));
+  border-bottom: calc(0.4 * var(--u)) solid var(--club);
+}
+.back .num {
+  font-family: var(--mono);
+  font-weight: 800;
+  font-size: calc(5 * var(--u));
+  color: var(--club);
+}
+.back h3 { font-size: calc(5 * var(--u)); font-weight: 700; line-height: 1.1; flex: 1; }
+.back .pos { color: var(--label); font-style: italic; font-size: calc(3.4 * var(--u)); }
+.details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 calc(3.6 * var(--u));
+  color: var(--value);
+  font-size: calc(3.3 * var(--u));
+}
+.back table {
+  border-collapse: collapse;
+  table-layout: fixed;
+  width: calc(var(--cols) * 100% / 9); /* 9 is BANK */
+  font-family: var(--mono);
+  font-size: calc(2.85 * var(--u));
+  font-variant-numeric: tabular-nums;
+}
+.back caption, .back .cap {
+  caption-side: top;
+  text-align: left;
+  color: var(--label);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: calc(3.2 * var(--u));
+  font-weight: 400;
+  padding-bottom: calc(0.4 * var(--u));
+}
+.back th {
+  color: var(--label);
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  text-align: right;
+  padding: 0;
+  border: 0;
+}
+.back td {
+  color: var(--value);
+  text-align: right;
+  padding: 0 0 calc(0.8 * var(--u));
+  border: 0;
+}
+.none p:last-child { font-size: calc(3.2 * var(--u)); }
+
+@page { size: letter; margin: 0.4in; }
+@media print {
+  body { background: none; padding: 0; color: CanvasText; }
+  .intro { margin-bottom: 0.25in; }
+  .intro p { color: CanvasText; }
+  .grid { display: block; }
+  .pair {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0.3in;
+    margin-bottom: 0.3in;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .front { width: 2.5in; --u: 0.025in; }
+  .back { width: 3.5in; --u: 0.035in; }
+}
+</style>
+</head>
+<body>
+<main>
+<header class="intro"><h1>Meridian Station Riveters, 3129</h1><p>One card for each of the 26 players on the club. Last season the club won 86 games and lost 76. Each front sits beside its back, and the page prints at card size, ready to cut out.</p></header>
+<div class="grid">
+<section class="pair"><article class="card front" data-player="4"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">88</span></div><h2 class="banner">Kenji Eriksen</h2><p class="pos">Shortstop</p></div></article><article class="card back" data-player="4"><div class="face"><header><span class="num">88</span><h3>Kenji Eriksen</h3><p class="pos">Shortstop</p></header><p class="details"><span>Age 23</span><span>Bats right, throws right</span><span>From Kindle</span></p><table style="--cols: 9"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th><th scope="col">hr</th><th scope="col">rbi</th></tr><tr><td>149</td><td>703</td><td>601</td><td>109</td><td>148</td><td>36</td><td>4</td><td>19</td><td>62</td></tr></tbody><tbody><tr><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th><th scope="col">avg</th><th scope="col">obp</th><th scope="col">slg</th><th scope="col">ops</th></tr><tr><td>89</td><td>171</td><td>20</td><td>7</td><td>.246</td><td>.350</td><td>.414</td><td>.764</td></tr></tbody></table><table style="--cols: 6"><caption>Today</caption><tbody><tr><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th></tr><tr><td>5</td><td>5</td><td>1</td><td>2</td><td>0</td><td>0</td></tr></tbody><tbody><tr><th scope="col">hr</th><th scope="col">rbi</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th></tr><tr><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr></tbody></table></div></article></section>
+<section class="pair"><article class="card front" data-player="0"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">71</span></div><h2 class="banner">Itzel Sesay</h2><p class="pos">Catcher</p></div></article><article class="card back" data-player="0"><div class="face"><header><span class="num">71</span><h3>Itzel Sesay</h3><p class="pos">Catcher</p></header><p class="details"><span>Age 30</span><span>Bats left, throws right</span><span>From Cinder Yards</span></p><table style="--cols: 9"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th><th scope="col">hr</th><th scope="col">rbi</th></tr><tr><td>122</td><td>560</td><td>487</td><td>93</td><td>145</td><td>33</td><td>3</td><td>23</td><td>61</td></tr></tbody><tbody><tr><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th><th scope="col">avg</th><th scope="col">obp</th><th scope="col">slg</th><th scope="col">ops</th></tr><tr><td>70</td><td>88</td><td>15</td><td>3</td><td>.298</td><td>.388</td><td>.520</td><td>.907</td></tr></tbody></table><table style="--cols: 6"><caption>Today</caption><tbody><tr><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th></tr><tr><td>5</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></tbody><tbody><tr><th scope="col">hr</th><th scope="col">rbi</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th></tr><tr><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td></tr></tbody></table></div></article></section>
+<section class="pair"><article class="card front" data-player="8"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">54</span></div><h2 class="banner">Amara Nakamura</h2><p class="pos">Designated hitter</p></div></article><article class="card back" data-player="8"><div class="face"><header><span class="num">54</span><h3>Amara Nakamura</h3><p class="pos">Designated hitter</p></header><p class="details"><span>Age 34</span><span>Bats both sides, throws right</span><span>From Kindle</span></p><table style="--cols: 9"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th><th scope="col">hr</th><th scope="col">rbi</th></tr><tr><td>149</td><td>670</td><td>575</td><td>81</td><td>138</td><td>28</td><td>3</td><td>9</td><td>67</td></tr></tbody><tbody><tr><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th><th scope="col">avg</th><th scope="col">obp</th><th scope="col">slg</th><th scope="col">ops</th></tr><tr><td>80</td><td>120</td><td>18</td><td>3</td><td>.240</td><td>.339</td><td>.346</td><td>.685</td></tr></tbody></table><table style="--cols: 6"><caption>Today</caption><tbody><tr><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th></tr><tr><td>5</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></tbody><tbody><tr><th scope="col">hr</th><th scope="col">rbi</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div></article></section>
+<section class="pair"><article class="card front" data-player="6"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">20</span></div><h2 class="banner long">Hadiza Wijeratne</h2><p class="pos">Center field</p></div></article><article class="card back" data-player="6"><div class="face"><header><span class="num">20</span><h3>Hadiza Wijeratne</h3><p class="pos">Center field</p></header><p class="details"><span>Age 25</span><span>Bats right, throws right</span><span>From Anvil Station</span></p><table style="--cols: 9"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th><th scope="col">hr</th><th scope="col">rbi</th></tr><tr><td>149</td><td>654</td><td>569</td><td>82</td><td>144</td><td>29</td><td>0</td><td>19</td><td>103</td></tr></tbody><tbody><tr><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th><th scope="col">avg</th><th scope="col">obp</th><th scope="col">slg</th><th scope="col">ops</th></tr><tr><td>74</td><td>154</td><td>19</td><td>4</td><td>.253</td><td>.343</td><td>.404</td><td>.747</td></tr></tbody></table><table style="--cols: 6"><caption>Today</caption><tbody><tr><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th></tr><tr><td>5</td><td>4</td><td>0</td><td>1</td><td>0</td><td>0</td></tr></tbody><tbody><tr><th scope="col">hr</th><th scope="col">rbi</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th></tr><tr><td>0</td><td>2</td><td>1</td><td>1</td><td>1</td><td>0</td></tr></tbody></table></div></article></section>
+<section class="pair"><article class="card front" data-player="3"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">22</span></div><h2 class="banner">Samira Mendoza</h2><p class="pos">Third base</p></div></article><article class="card back" data-player="3"><div class="face"><header><span class="num">22</span><h3>Samira Mendoza</h3><p class="pos">Third base</p></header><p class="details"><span>Age 28</span><span>Bats both sides, throws right</span><span>From Wick</span></p><table style="--cols: 9"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th><th scope="col">hr</th><th scope="col">rbi</th></tr><tr><td>149</td><td>635</td><td>550</td><td>84</td><td>116</td><td>20</td><td>3</td><td>35</td><td>100</td></tr></tbody><tbody><tr><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th><th scope="col">avg</th><th scope="col">obp</th><th scope="col">slg</th><th scope="col">ops</th></tr><tr><td>77</td><td>182</td><td>10</td><td>5</td><td>.211</td><td>.309</td><td>.449</td><td>.758</td></tr></tbody></table><table style="--cols: 6"><caption>Today</caption><tbody><tr><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th></tr><tr><td>4</td><td>3</td><td>2</td><td>1</td><td>0</td><td>0</td></tr></tbody><tbody><tr><th scope="col">hr</th><th scope="col">rbi</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td></tr></tbody></table></div></article></section>
+<section class="pair"><article class="card front" data-player="1"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">16</span></div><h2 class="banner">Dagny Mendoza</h2><p class="pos">First base</p></div></article><article class="card back" data-player="1"><div class="face"><header><span class="num">16</span><h3>Dagny Mendoza</h3><p class="pos">First base</p></header><p class="details"><span>Age 27</span><span>Bats left, throws right</span><span>From Kindle</span></p><table style="--cols: 9"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th><th scope="col">hr</th><th scope="col">rbi</th></tr><tr><td>149</td><td>626</td><td>592</td><td>66</td><td>161</td><td>45</td><td>2</td><td>25</td><td>101</td></tr></tbody><tbody><tr><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th><th scope="col">avg</th><th scope="col">obp</th><th scope="col">slg</th><th scope="col">ops</th></tr><tr><td>30</td><td>99</td><td>14</td><td>3</td><td>.272</td><td>.308</td><td>.481</td><td>.790</td></tr></tbody></table><table style="--cols: 6"><caption>Today</caption><tbody><tr><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th></tr><tr><td>4</td><td>3</td><td>1</td><td>1</td><td>0</td><td>0</td></tr></tbody><tbody><tr><th scope="col">hr</th><th scope="col">rbi</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th></tr><tr><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div></article></section>
+<section class="pair"><article class="card front" data-player="2"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d1">6</span></div><h2 class="banner">Elif Villanueva</h2><p class="pos">Second base</p></div></article><article class="card back" data-player="2"><div class="face"><header><span class="num">6</span><h3>Elif Villanueva</h3><p class="pos">Second base</p></header><p class="details"><span>Age 31</span><span>Bats right, throws right</span><span>From Anvil</span></p><table style="--cols: 9"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th><th scope="col">hr</th><th scope="col">rbi</th></tr><tr><td>150</td><td>618</td><td>531</td><td>62</td><td>120</td><td>31</td><td>0</td><td>12</td><td>65</td></tr></tbody><tbody><tr><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th><th scope="col">avg</th><th scope="col">obp</th><th scope="col">slg</th><th scope="col">ops</th></tr><tr><td>71</td><td>162</td><td>6</td><td>5</td><td>.226</td><td>.322</td><td>.352</td><td>.675</td></tr></tbody></table><table style="--cols: 6"><caption>Today</caption><tbody><tr><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th></tr><tr><td>4</td><td>4</td><td>1</td><td>1</td><td>1</td><td>0</td></tr></tbody><tbody><tr><th scope="col">hr</th><th scope="col">rbi</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th></tr><tr><td>0</td><td>2</td><td>0</td><td>2</td><td>0</td><td>0</td></tr></tbody></table></div></article></section>
+<section class="pair"><article class="card front" data-player="7"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">46</span></div><h2 class="banner">Wei Sasaki</h2><p class="pos">Right field</p></div></article><article class="card back" data-player="7"><div class="face"><header><span class="num">46</span><h3>Wei Sasaki</h3><p class="pos">Right field</p></header><p class="details"><span>Age 31</span><span>Bats right, throws right</span><span>From Lodestone</span></p><table style="--cols: 9"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th><th scope="col">hr</th><th scope="col">rbi</th></tr><tr><td>150</td><td>598</td><td>553</td><td>54</td><td>122</td><td>26</td><td>2</td><td>4</td><td>42</td></tr></tbody><tbody><tr><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th><th scope="col">avg</th><th scope="col">obp</th><th scope="col">slg</th><th scope="col">ops</th></tr><tr><td>28</td><td>154</td><td>9</td><td>2</td><td>.221</td><td>.269</td><td>.297</td><td>.566</td></tr></tbody></table><table style="--cols: 6"><caption>Today</caption><tbody><tr><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th></tr><tr><td>4</td><td>4</td><td>0</td><td>1</td><td>0</td><td>0</td></tr></tbody><tbody><tr><th scope="col">hr</th><th scope="col">rbi</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th></tr><tr><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td></tr></tbody></table></div></article></section>
+<section class="pair"><article class="card front" data-player="5"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">96</span></div><h2 class="banner">Yuna Cauich</h2><p class="pos">Left field</p></div></article><article class="card back" data-player="5"><div class="face"><header><span class="num">96</span><h3>Yuna Cauich</h3><p class="pos">Left field</p></header><p class="details"><span>Age 27</span><span>Bats right, throws right</span><span>From Wick</span></p><table style="--cols: 9"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th><th scope="col">hr</th><th scope="col">rbi</th></tr><tr><td>150</td><td>575</td><td>550</td><td>65</td><td>142</td><td>28</td><td>3</td><td>17</td><td>67</td></tr></tbody><tbody><tr><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th><th scope="col">avg</th><th scope="col">obp</th><th scope="col">slg</th><th scope="col">ops</th></tr><tr><td>14</td><td>174</td><td>13</td><td>3</td><td>.258</td><td>.284</td><td>.413</td><td>.697</td></tr></tbody></table><table style="--cols: 6"><caption>Today</caption><tbody><tr><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th></tr><tr><td>4</td><td>4</td><td>2</td><td>3</td><td>0</td><td>0</td></tr></tbody><tbody><tr><th scope="col">hr</th><th scope="col">rbi</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th></tr><tr><td>1</td><td>2</td><td>0</td><td>1</td><td>0</td><td>0</td></tr></tbody></table></div></article></section>
+<section class="pair"><article class="card front" data-player="9"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">47</span></div><h2 class="banner">Wei Vargas</h2><p class="pos">Catcher</p></div></article><article class="card back" data-player="9"><div class="face"><header><span class="num">47</span><h3>Wei Vargas</h3><p class="pos">Catcher</p></header><p class="details"><span>Age 28</span><span>Bats left, throws right</span><span>From Cairn</span></p><table style="--cols: 9"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th><th scope="col">hr</th><th scope="col">rbi</th></tr><tr><td>40</td><td>187</td><td>162</td><td>20</td><td>40</td><td>14</td><td>0</td><td>1</td><td>15</td></tr></tbody><tbody><tr><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th><th scope="col">avg</th><th scope="col">obp</th><th scope="col">slg</th><th scope="col">ops</th></tr><tr><td>19</td><td>42</td><td>4</td><td>1</td><td>.247</td><td>.348</td><td>.352</td><td>.699</td></tr></tbody></table><p class="cap">Did not play today.</p></div></article></section>
+<section class="pair"><article class="card front" data-player="10"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">94</span></div><h2 class="banner">Tenzin Pryce</h2><p class="pos">Second base</p></div></article><article class="card back" data-player="10"><div class="face"><header><span class="num">94</span><h3>Tenzin Pryce</h3><p class="pos">Second base</p></header><p class="details"><span>Age 28</span><span>Bats right, throws right</span><span>From Lodestone</span></p><table style="--cols: 9"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th><th scope="col">hr</th><th scope="col">rbi</th></tr><tr><td>34</td><td>146</td><td>141</td><td>15</td><td>36</td><td>9</td><td>0</td><td>5</td><td>13</td></tr></tbody><tbody><tr><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th><th scope="col">avg</th><th scope="col">obp</th><th scope="col">slg</th><th scope="col">ops</th></tr><tr><td>3</td><td>25</td><td>2</td><td>1</td><td>.255</td><td>.274</td><td>.426</td><td>.700</td></tr></tbody></table><p class="cap">Did not play today.</p></div></article></section>
+<section class="pair"><article class="card front" data-player="11"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">58</span></div><h2 class="banner">Kenji Sorensen</h2><p class="pos">Shortstop</p></div></article><article class="card back" data-player="11"><div class="face"><header><span class="num">58</span><h3>Kenji Sorensen</h3><p class="pos">Shortstop</p></header><p class="details"><span>Age 34</span><span>Bats right, throws right</span><span>From Cinder Yards</span></p><table style="--cols: 9"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th><th scope="col">hr</th><th scope="col">rbi</th></tr><tr><td>34</td><td>143</td><td>132</td><td>16</td><td>33</td><td>10</td><td>2</td><td>7</td><td>22</td></tr></tbody><tbody><tr><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th><th scope="col">avg</th><th scope="col">obp</th><th scope="col">slg</th><th scope="col">ops</th></tr><tr><td>7</td><td>24</td><td>1</td><td>0</td><td>.250</td><td>.303</td><td>.515</td><td>.818</td></tr></tbody></table><p class="cap">Did not play today.</p></div></article></section>
+<section class="pair"><article class="card front" data-player="12"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">68</span></div><h2 class="banner">Adaeze Nkosi</h2><p class="pos">Center field</p></div></article><article class="card back" data-player="12"><div class="face"><header><span class="num">68</span><h3>Adaeze Nkosi</h3><p class="pos">Center field</p></header><p class="details"><span>Age 28</span><span>Bats left, throws left</span><span>From Kindle</span></p><table style="--cols: 9"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">pa</th><th scope="col">ab</th><th scope="col">r</th><th scope="col">h</th><th scope="col">2b</th><th scope="col">3b</th><th scope="col">hr</th><th scope="col">rbi</th></tr><tr><td>33</td><td>144</td><td>129</td><td>20</td><td>39</td><td>3</td><td>1</td><td>9</td><td>19</td></tr></tbody><tbody><tr><th scope="col">bb</th><th scope="col">k</th><th scope="col">sb</th><th scope="col">cs</th><th scope="col">avg</th><th scope="col">obp</th><th scope="col">slg</th><th scope="col">ops</th></tr><tr><td>14</td><td>16</td><td>7</td><td>2</td><td>.302</td><td>.375</td><td>.550</td><td>.925</td></tr></tbody></table><p class="cap">Did not play today.</p></div></article></section>
+<section class="pair"><article class="card front" data-player="13"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">45</span></div><h2 class="banner">Lucan Huaman</h2><p class="pos">Starting pitcher</p></div></article><article class="card back" data-player="13"><div class="face"><header><span class="num">45</span><h3>Lucan Huaman</h3><p class="pos">Starting pitcher</p></header><p class="details"><span>Age 25</span><span>Bats left, throws left</span><span>From Gantry</span></p><table style="--cols: 8"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">gs</th><th scope="col">w</th><th scope="col">l</th><th scope="col">sv</th><th scope="col">hld</th><th scope="col">ip</th><th scope="col">h</th></tr><tr><td>33</td><td>33</td><td>11</td><td>7</td><td>0</td><td>0</td><td>193.2</td><td>181</td></tr></tbody><tbody><tr><th scope="col">r</th><th scope="col">er</th><th scope="col">hr</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">era</th><th scope="col">whip</th></tr><tr><td>98</td><td>92</td><td>30</td><td>66</td><td>192</td><td>4.28</td><td>1.28</td></tr></tbody></table><table style="--cols: 9"><caption>Today</caption><tbody><tr><th scope="col">ip</th><th scope="col">h</th><th scope="col">r</th><th scope="col">er</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">hr</th><th scope="col">p-s</th><th scope="col">dec</th></tr><tr><td>4.0</td><td>7</td><td>6</td><td>6</td><td>2</td><td>4</td><td>2</td><td>76-52</td><td>Loss</td></tr></tbody></table></div></article></section>
+<section class="pair"><article class="card front" data-player="14"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">66</span></div><h2 class="banner">Esme Pham</h2><p class="pos">Starting pitcher</p></div></article><article class="card back" data-player="14"><div class="face"><header><span class="num">66</span><h3>Esme Pham</h3><p class="pos">Starting pitcher</p></header><p class="details"><span>Age 27</span><span>Bats left, throws left</span><span>From Cinder Yards</span></p><table style="--cols: 8"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">gs</th><th scope="col">w</th><th scope="col">l</th><th scope="col">sv</th><th scope="col">hld</th><th scope="col">ip</th><th scope="col">h</th></tr><tr><td>33</td><td>33</td><td>10</td><td>11</td><td>0</td><td>0</td><td>202.1</td><td>186</td></tr></tbody><tbody><tr><th scope="col">r</th><th scope="col">er</th><th scope="col">hr</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">era</th><th scope="col">whip</th></tr><tr><td>87</td><td>84</td><td>26</td><td>96</td><td>228</td><td>3.74</td><td>1.39</td></tr></tbody></table><p class="cap">Did not play today.</p></div></article></section>
+<section class="pair"><article class="card front" data-player="15"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">64</span></div><h2 class="banner">Xiulan Nakamura</h2><p class="pos">Starting pitcher</p></div></article><article class="card back" data-player="15"><div class="face"><header><span class="num">64</span><h3>Xiulan Nakamura</h3><p class="pos">Starting pitcher</p></header><p class="details"><span>Age 28</span><span>Bats right, throws right</span><span>From Ember</span></p><table style="--cols: 8"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">gs</th><th scope="col">w</th><th scope="col">l</th><th scope="col">sv</th><th scope="col">hld</th><th scope="col">ip</th><th scope="col">h</th></tr><tr><td>32</td><td>32</td><td>5</td><td>11</td><td>0</td><td>0</td><td>178.0</td><td>178</td></tr></tbody><tbody><tr><th scope="col">r</th><th scope="col">er</th><th scope="col">hr</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">era</th><th scope="col">whip</th></tr><tr><td>122</td><td>109</td><td>37</td><td>87</td><td>148</td><td>5.51</td><td>1.49</td></tr></tbody></table><p class="cap">Did not play today.</p></div></article></section>
+<section class="pair"><article class="card front" data-player="16"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">49</span></div><h2 class="banner">Sora Seo</h2><p class="pos">Starting pitcher</p></div></article><article class="card back" data-player="16"><div class="face"><header><span class="num">49</span><h3>Sora Seo</h3><p class="pos">Starting pitcher</p></header><p class="details"><span>Age 27</span><span>Bats left, throws left</span><span>From Cinder Yards</span></p><table style="--cols: 8"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">gs</th><th scope="col">w</th><th scope="col">l</th><th scope="col">sv</th><th scope="col">hld</th><th scope="col">ip</th><th scope="col">h</th></tr><tr><td>32</td><td>32</td><td>6</td><td>10</td><td>0</td><td>0</td><td>147.1</td><td>135</td></tr></tbody><tbody><tr><th scope="col">r</th><th scope="col">er</th><th scope="col">hr</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">era</th><th scope="col">whip</th></tr><tr><td>82</td><td>79</td><td>22</td><td>65</td><td>167</td><td>4.83</td><td>1.36</td></tr></tbody></table><p class="cap">Did not play today.</p></div></article></section>
+<section class="pair"><article class="card front" data-player="17"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">35</span></div><h2 class="banner">Zeynep Nguyen</h2><p class="pos">Starting pitcher</p></div></article><article class="card back" data-player="17"><div class="face"><header><span class="num">35</span><h3>Zeynep Nguyen</h3><p class="pos">Starting pitcher</p></header><p class="details"><span>Age 24</span><span>Bats left, throws left</span><span>From Anvil Station</span></p><table style="--cols: 8"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">gs</th><th scope="col">w</th><th scope="col">l</th><th scope="col">sv</th><th scope="col">hld</th><th scope="col">ip</th><th scope="col">h</th></tr><tr><td>32</td><td>32</td><td>14</td><td>8</td><td>0</td><td>0</td><td>198.2</td><td>155</td></tr></tbody><tbody><tr><th scope="col">r</th><th scope="col">er</th><th scope="col">hr</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">era</th><th scope="col">whip</th></tr><tr><td>89</td><td>84</td><td>37</td><td>59</td><td>234</td><td>3.81</td><td>1.08</td></tr></tbody></table><p class="cap">Did not play today.</p></div></article></section>
+<section class="pair"><article class="card front" data-player="18"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">83</span></div><h2 class="banner">Farid Abernathy</h2><p class="pos">Relief pitcher</p></div></article><article class="card back" data-player="18"><div class="face"><header><span class="num">83</span><h3>Farid Abernathy</h3><p class="pos">Relief pitcher</p></header><p class="details"><span>Age 35</span><span>Bats right, throws left</span><span>From Cinder Yards</span></p><table style="--cols: 8"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">gs</th><th scope="col">w</th><th scope="col">l</th><th scope="col">sv</th><th scope="col">hld</th><th scope="col">ip</th><th scope="col">h</th></tr><tr><td>65</td><td>0</td><td>6</td><td>6</td><td>35</td><td>3</td><td>61.0</td><td>50</td></tr></tbody><tbody><tr><th scope="col">r</th><th scope="col">er</th><th scope="col">hr</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">era</th><th scope="col">whip</th></tr><tr><td>33</td><td>29</td><td>5</td><td>29</td><td>65</td><td>4.28</td><td>1.30</td></tr></tbody></table><table style="--cols: 9"><caption>Today</caption><tbody><tr><th scope="col">ip</th><th scope="col">h</th><th scope="col">r</th><th scope="col">er</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">hr</th><th scope="col">p-s</th><th scope="col">dec</th></tr><tr><td>1.0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>8-6</td><td></td></tr></tbody></table></div></article></section>
+<section class="pair"><article class="card front" data-player="19"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">10</span></div><h2 class="banner">Ilse Yamada</h2><p class="pos">Relief pitcher</p></div></article><article class="card back" data-player="19"><div class="face"><header><span class="num">10</span><h3>Ilse Yamada</h3><p class="pos">Relief pitcher</p></header><p class="details"><span>Age 28</span><span>Bats right, throws right</span><span>From Kindle</span></p><table style="--cols: 8"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">gs</th><th scope="col">w</th><th scope="col">l</th><th scope="col">sv</th><th scope="col">hld</th><th scope="col">ip</th><th scope="col">h</th></tr><tr><td>56</td><td>0</td><td>1</td><td>4</td><td>4</td><td>40</td><td>51.0</td><td>53</td></tr></tbody><tbody><tr><th scope="col">r</th><th scope="col">er</th><th scope="col">hr</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">era</th><th scope="col">whip</th></tr><tr><td>37</td><td>34</td><td>8</td><td>25</td><td>55</td><td>6.00</td><td>1.53</td></tr></tbody></table><p class="cap">Did not play today.</p></div></article></section>
+<section class="pair"><article class="card front" data-player="20"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">13</span></div><h2 class="banner">Njeri Adeyemi</h2><p class="pos">Relief pitcher</p></div></article><article class="card back" data-player="20"><div class="face"><header><span class="num">13</span><h3>Njeri Adeyemi</h3><p class="pos">Relief pitcher</p></header><p class="details"><span>Age 24</span><span>Bats left, throws right</span><span>From Kindle</span></p><table style="--cols: 8"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">gs</th><th scope="col">w</th><th scope="col">l</th><th scope="col">sv</th><th scope="col">hld</th><th scope="col">ip</th><th scope="col">h</th></tr><tr><td>52</td><td>0</td><td>3</td><td>2</td><td>8</td><td>18</td><td>48.1</td><td>44</td></tr></tbody><tbody><tr><th scope="col">r</th><th scope="col">er</th><th scope="col">hr</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">era</th><th scope="col">whip</th></tr><tr><td>24</td><td>22</td><td>5</td><td>17</td><td>57</td><td>4.10</td><td>1.26</td></tr></tbody></table><p class="cap">Did not play today.</p></div></article></section>
+<section class="pair"><article class="card front" data-player="21"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">14</span></div><h2 class="banner">Sora Huang</h2><p class="pos">Relief pitcher</p></div></article><article class="card back" data-player="21"><div class="face"><header><span class="num">14</span><h3>Sora Huang</h3><p class="pos">Relief pitcher</p></header><p class="details"><span>Age 31</span><span>Bats right, throws right</span><span>From Gantry</span></p><table style="--cols: 8"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">gs</th><th scope="col">w</th><th scope="col">l</th><th scope="col">sv</th><th scope="col">hld</th><th scope="col">ip</th><th scope="col">h</th></tr><tr><td>88</td><td>0</td><td>9</td><td>3</td><td>2</td><td>5</td><td>71.0</td><td>63</td></tr></tbody><tbody><tr><th scope="col">r</th><th scope="col">er</th><th scope="col">hr</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">era</th><th scope="col">whip</th></tr><tr><td>37</td><td>32</td><td>7</td><td>41</td><td>47</td><td>4.06</td><td>1.46</td></tr></tbody></table><table style="--cols: 9"><caption>Today</caption><tbody><tr><th scope="col">ip</th><th scope="col">h</th><th scope="col">r</th><th scope="col">er</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">hr</th><th scope="col">p-s</th><th scope="col">dec</th></tr><tr><td>1.0</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>19-13</td><td></td></tr></tbody></table></div></article></section>
+<section class="pair"><article class="card front" data-player="22"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">32</span></div><h2 class="banner">Priya Falconer</h2><p class="pos">Relief pitcher</p></div></article><article class="card back" data-player="22"><div class="face"><header><span class="num">32</span><h3>Priya Falconer</h3><p class="pos">Relief pitcher</p></header><p class="details"><span>Age 31</span><span>Bats left, throws left</span><span>From Cinder Yards</span></p><table style="--cols: 8"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">gs</th><th scope="col">w</th><th scope="col">l</th><th scope="col">sv</th><th scope="col">hld</th><th scope="col">ip</th><th scope="col">h</th></tr><tr><td>88</td><td>0</td><td>5</td><td>5</td><td>0</td><td>9</td><td>63.0</td><td>50</td></tr></tbody><tbody><tr><th scope="col">r</th><th scope="col">er</th><th scope="col">hr</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">era</th><th scope="col">whip</th></tr><tr><td>25</td><td>24</td><td>9</td><td>25</td><td>69</td><td>3.43</td><td>1.19</td></tr></tbody></table><table style="--cols: 9"><caption>Today</caption><tbody><tr><th scope="col">ip</th><th scope="col">h</th><th scope="col">r</th><th scope="col">er</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">hr</th><th scope="col">p-s</th><th scope="col">dec</th></tr><tr><td>0.1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>12-6</td><td></td></tr></tbody></table></div></article></section>
+<section class="pair"><article class="card front" data-player="23"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">84</span></div><h2 class="banner">Malee Voss</h2><p class="pos">Relief pitcher</p></div></article><article class="card back" data-player="23"><div class="face"><header><span class="num">84</span><h3>Malee Voss</h3><p class="pos">Relief pitcher</p></header><p class="details"><span>Age 29</span><span>Bats right, throws right</span><span>From Lodestone</span></p><table style="--cols: 8"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">gs</th><th scope="col">w</th><th scope="col">l</th><th scope="col">sv</th><th scope="col">hld</th><th scope="col">ip</th><th scope="col">h</th></tr><tr><td>87</td><td>0</td><td>5</td><td>0</td><td>1</td><td>7</td><td>74.1</td><td>79</td></tr></tbody><tbody><tr><th scope="col">r</th><th scope="col">er</th><th scope="col">hr</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">era</th><th scope="col">whip</th></tr><tr><td>37</td><td>33</td><td>8</td><td>18</td><td>47</td><td>4.00</td><td>1.30</td></tr></tbody></table><table style="--cols: 9"><caption>Today</caption><tbody><tr><th scope="col">ip</th><th scope="col">h</th><th scope="col">r</th><th scope="col">er</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">hr</th><th scope="col">p-s</th><th scope="col">dec</th></tr><tr><td>0.2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3-2</td><td></td></tr></tbody></table></div></article></section>
+<section class="pair"><article class="card front" data-player="24"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">89</span></div><h2 class="banner">Sione Yilma</h2><p class="pos">Relief pitcher</p></div></article><article class="card back" data-player="24"><div class="face"><header><span class="num">89</span><h3>Sione Yilma</h3><p class="pos">Relief pitcher</p></header><p class="details"><span>Age 23</span><span>Bats right, throws right</span><span>From Cairn</span></p><table style="--cols: 8"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">gs</th><th scope="col">w</th><th scope="col">l</th><th scope="col">sv</th><th scope="col">hld</th><th scope="col">ip</th><th scope="col">h</th></tr><tr><td>87</td><td>0</td><td>6</td><td>5</td><td>1</td><td>5</td><td>77.1</td><td>85</td></tr></tbody><tbody><tr><th scope="col">r</th><th scope="col">er</th><th scope="col">hr</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">era</th><th scope="col">whip</th></tr><tr><td>43</td><td>39</td><td>10</td><td>25</td><td>42</td><td>4.54</td><td>1.42</td></tr></tbody></table><table style="--cols: 9"><caption>Today</caption><tbody><tr><th scope="col">ip</th><th scope="col">h</th><th scope="col">r</th><th scope="col">er</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">hr</th><th scope="col">p-s</th><th scope="col">dec</th></tr><tr><td>1.0</td><td>1</td><td>2</td><td>0</td><td>0</td><td>1</td><td>1</td><td>23-17</td><td></td></tr></tbody></table></div></article></section>
+<section class="pair"><article class="card front" data-player="25"><div class="face"><p class="club">Meridian Station Riveters</p><div class="board"><span class="lit d2">38</span></div><h2 class="banner long">Makena Mukherjee</h2><p class="pos">Relief pitcher</p></div></article><article class="card back" data-player="25"><div class="face"><header><span class="num">38</span><h3>Makena Mukherjee</h3><p class="pos">Relief pitcher</p></header><p class="details"><span>Age 25</span><span>Bats left, throws left</span><span>From Anvil</span></p><table style="--cols: 8"><caption>Last season, 3129 (Riveters 86-76)</caption><tbody><tr><th scope="col">g</th><th scope="col">gs</th><th scope="col">w</th><th scope="col">l</th><th scope="col">sv</th><th scope="col">hld</th><th scope="col">ip</th><th scope="col">h</th></tr><tr><td>87</td><td>0</td><td>5</td><td>4</td><td>0</td><td>10</td><td>77.2</td><td>84</td></tr></tbody><tbody><tr><th scope="col">r</th><th scope="col">er</th><th scope="col">hr</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">era</th><th scope="col">whip</th></tr><tr><td>49</td><td>38</td><td>17</td><td>19</td><td>66</td><td>4.40</td><td>1.33</td></tr></tbody></table><table style="--cols: 9"><caption>Today</caption><tbody><tr><th scope="col">ip</th><th scope="col">h</th><th scope="col">r</th><th scope="col">er</th><th scope="col">bb</th><th scope="col">k</th><th scope="col">hr</th><th scope="col">p-s</th><th scope="col">dec</th></tr><tr><td>1.0</td><td>3</td><td>1</td><td>1</td><td>0</td><td>3</td><td>0</td><td>22-19</td><td></td></tr></tbody></table></div></article></section>
+</div>
+</main>
+</body>
+</html>

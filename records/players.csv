@@ -1,0 +1,53 @@
+id,club,name,number,age,bats,throws,position,home
+30,CAL,Aiko Dovrak,20,24,R,R,SS,Ember Dock
+32,CAL,Maren Wijeratne,55,32,L,R,CF,Wick
+26,CAL,Rohan Abernathy,32,23,L,R,C,Cinder
+27,CAL,Efua Lam,19,30,R,R,1B,Ember Dock
+29,CAL,Yusuf Pryce,92,33,R,R,3B,Kindle
+34,CAL,Imani Tanaka,7,26,R,R,DH,Drift Station
+28,CAL,Njeri Whitlock,84,30,S,R,2B,Kindle
+31,CAL,Vikram Haldane,45,28,L,R,LF,Drift Station
+33,CAL,Anh Kovac,79,31,L,R,RF,Kindle
+35,CAL,Efua Osei,10,27,R,R,C,Wanderer
+36,CAL,Zawadi Lim,21,38,R,R,2B,Drift
+37,CAL,Aiko Nguyen,29,25,R,R,SS,Anvil
+38,CAL,Dewi Nahuel,24,24,L,R,CF,Drift Station
+39,CAL,Yuna Zielinski,83,27,R,R,SP,Cinder Yards
+40,CAL,Tendai Tsai,6,23,L,R,SP,Ember
+41,CAL,Thiago Faleolo,14,29,R,R,SP,Wick
+42,CAL,Yael Huang,64,31,R,R,SP,Ember Dock
+43,CAL,Priya Urquhart,97,29,R,R,SP,Drift
+44,CAL,Joaquin Faleolo,22,29,R,R,RP,Wanderer
+45,CAL,Quill Oliveira,67,35,L,L,RP,Kindle
+46,CAL,Omid Farahani,4,25,R,R,RP,Drift
+47,CAL,Efua Sandhu,78,31,R,R,RP,Cairn
+48,CAL,Aldous Dovrak,66,25,R,R,RP,Cairn
+49,CAL,Sanjay Whitlock,18,30,R,R,RP,Cairn
+50,CAL,Nivi Mukherjee,31,25,R,R,RP,Cinder
+51,CAL,Devika Banerjee,44,23,R,R,RP,Anvil Station
+4,MER,Kenji Eriksen,88,23,R,R,SS,Kindle
+0,MER,Itzel Sesay,71,30,L,R,C,Cinder Yards
+8,MER,Amara Nakamura,54,34,S,R,DH,Kindle
+6,MER,Hadiza Wijeratne,20,25,R,R,CF,Anvil Station
+3,MER,Samira Mendoza,22,28,S,R,3B,Wick
+1,MER,Dagny Mendoza,16,27,L,R,1B,Kindle
+2,MER,Elif Villanueva,6,31,R,R,2B,Anvil
+7,MER,Wei Sasaki,46,31,R,R,RF,Lodestone
+5,MER,Yuna Cauich,96,27,R,R,LF,Wick
+9,MER,Wei Vargas,47,28,L,R,C,Cairn
+10,MER,Tenzin Pryce,94,28,R,R,2B,Lodestone
+11,MER,Kenji Sorensen,58,34,R,R,SS,Cinder Yards
+12,MER,Adaeze Nkosi,68,28,L,L,CF,Kindle
+13,MER,Lucan Huaman,45,25,L,L,SP,Gantry
+14,MER,Esme Pham,66,27,L,L,SP,Cinder Yards
+15,MER,Xiulan Nakamura,64,28,R,R,SP,Ember
+16,MER,Sora Seo,49,27,L,L,SP,Cinder Yards
+17,MER,Zeynep Nguyen,35,24,L,L,SP,Anvil Station
+18,MER,Farid Abernathy,83,35,R,L,RP,Cinder Yards
+19,MER,Ilse Yamada,10,28,R,R,RP,Kindle
+20,MER,Njeri Adeyemi,13,24,L,R,RP,Kindle
+21,MER,Sora Huang,14,31,R,R,RP,Gantry
+22,MER,Priya Falconer,32,31,L,L,RP,Cinder Yards
+23,MER,Malee Voss,84,29,R,R,RP,Lodestone
+24,MER,Sione Yilma,89,23,R,R,RP,Cairn
+25,MER,Makena Mukherjee,38,25,L,L,RP,Anvil

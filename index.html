@@ -1,0 +1,139 @@
+---
+title: Night Game
+---
+<h1 class="visually-hidden">Night Game: baseball in the terminal, pitch by pitch, under the lights. {{ site.description }}</h1>
+
+<div class="hero">
+  <div class="wide">{% include screens/hero.html %}</div>
+  <div class="narrow">{% include screens/radio-80.html %}</div>
+</div>
+<p class="tagline">{{ site.description }}</p>
+<p class="ready">Good evening, everybody, from Meridian Station, where it's the bottom of the 8th.</p>
+
+<section class="window" aria-labelledby="uniform">
+  <h2 id="uniform">Out of uniform</h2>
+  <p>Night Game is a baseball simulation for your terminal. It plays a full game, pitch by pitch, under the current major-league rules, and you manage one club from the bench. You never see a player's true ratings. You read the call, the box score, the dugout and the cards, as a manager would. It needs a terminal of 80 columns by 24 rows or more, works over SSH, and the keyboard does everything.</p>
+  <p>It is set in the universe of <a href="https://ghost-boat.com">Ghost Boat</a>, our submarine game set in space. The clubs come from its stations and moons, and every game is played at night, under the lights. Night Game is in development, under a working title, and not yet for sale. The rest of this page is from the press box.</p>
+</section>
+
+<section class="window notice" aria-labelledby="bulletin">
+  <h2 id="bulletin">Press box bulletin</h2>
+  <p class="posted">POSTED BY THE OFFICIAL SCORER
+FOR THE PRESS, THE BOOTH AND THE CLUBS</p>
+  <p><strong>Every game is a night game.</strong> Gates open at local dusk. First pitch when the lights are hot.</p>
+  <p>The scorer's rulings on hits and errors are final. Earned runs are figured by the book, and so is the save.</p>
+  <p>The booth calls every pitch. Listeners who fall asleep in the 7th will find the whole game in the log.</p>
+  <p>Ratings are not posted. Do not ask the scouts for them. Do not ask the scorer either.</p>
+  <p>The Official Scorer</p>
+</section>
+
+<section class="window" aria-labelledby="air">
+  <h2 id="air">On the air</h2>
+  <p>The game comes to you as a radio call, one line every second and a half, at a pace a listener can follow. Each play is written in the margin in a scorer's shorthand: <code>K</code> for a strikeout, <code>ꓘ</code> for one looking, <code>6-3</code> for a grounder to short, <code>F8</code> for a fly to center. Beside the call, the bases with each runner named, and the matchup: the batter against the pitcher, with today's lines and last season's.</p>
+  <ul class="points">
+    <li><strong>Your pace.</strong> <kbd>Space</kbd> pauses the call. <kbd>+</kbd> and <kbd>-</kbd> run it from <code>x1</code> to <code>x16</code>. The game never plays ahead of what you have heard.</li>
+    <li><strong>The whole log.</strong> <kbd>l</kbd> opens every line of the call so far, each with its time on the air. <code>:log Bunt them over.</code> adds your own line, as the manager's, and keeps it in <code>logbook.md</code>.</li>
+    <li><strong>The webcast.</strong> <kbd>v</kbd> draws the field instead: the fielders at their positions, the runners on their bases, the batter and the pitcher on either side.</li>
+    <li><strong>A game beside your work.</strong> The title row shows the inning and the count, so the game reads at a glance from another pane. The terminal bell, if you want it, rings only when the manager is wanted, and at the end.</li>
+  </ul>
+  {% include shot.html name="webcast" %}
+</section>
+
+<section class="window" aria-labelledby="booth">
+  <h2 id="booth">From the booth</h2>
+  <p>Some of what the booth said in that game, the Calder's Reach Comets at the Meridian Station Riveters, seed 2026:</p>
+  <ul class="booth">
+    <li><span class="who">TOP 1ST</span><q>Yusuf Pryce hits it a long way... and it's gone! A home run. Comets 3, Riveters 0.</q></li>
+    <li><span class="who">BOTTOM 8TH</span><q>Villanueva doubles to center. S. Mendoza scores. D. Mendoza scores.</q></li>
+    <li><span class="who">FINAL</span><q>And that's the ball game. Calder's Reach 9, Meridian Station 7.</q></li>
+  </ul>
+</section>
+
+<section class="window" aria-labelledby="bench">
+  <h2 id="bench">From the bench</h2>
+  <p>You manage in words. <kbd>:</kbd> opens the bench line, and the game takes an order the way a manager would give it: <code>pinch 7 Ortega</code>, <code>warm Haldane</code>, <code>bring Haldane</code>, <code>bunt</code>, <code>squeeze</code>, <code>hit and run</code>, <code>steal 2</code>, <code>infield in</code>, <code>depth dp</code>, <code>ibb</code>. An order that does not stand is refused in a sentence that says why. A pitching change waits for a capital <kbd>B</kbd>, so a slip of the finger never pulls your starter.</p>
+  <ul class="points">
+    <li><strong>The bench coach.</strong> When the call has said what led to a decision, <kbd>c</kbd> puts the coach's suggestion on the line, for you to edit or send.</li>
+    <li><strong>The pitching coach's word.</strong> Fresh, Tiring or Spent, beside the pitch count. That is all the coach will tell you.</li>
+    <li><strong>The players' own calls.</strong> The batter and the catcher challenge a ball-strike call on their own judgement, as the rules now allow. You have no challenge to make. You watch, and you pick players with a good eye.</li>
+  </ul>
+  {% include shot.html name="bench" %}
+  {% include shot.html name="dugout" %}
+</section>
+
+<section class="window" aria-labelledby="scorer">
+  <h2 id="scorer">The official scorer</h2>
+  <p>After the final out, <kbd>b</kbd> opens the box score. The scorer keeps it by the rule book: earned runs, the winning and losing pitchers, the save, double plays, men left on base, and each club's ball-strike challenges, made and overturned. Every player has a card. <kbd>Enter</kbd> opens it, and <kbd>f</kbd> turns it over: today's line on the back, and a whole last season, played by the engine itself, not made up.</p>
+  {% include shot.html name="box" %}
+  <div class="pair">
+    {% include shot.html name="card-front" %}
+    {% include shot.html name="card-back" %}
+  </div>
+</section>
+
+<section class="window" aria-labelledby="numbers">
+  <h2 id="numbers">By the numbers</h2>
+  <p>Night Game is the sabermetric one among our games. Its statistics are computed exactly, by their published definitions, and its engine answers to the major leagues' own totals.</p>
+  <ul class="points">
+    <li><strong>The pitch engine.</strong> Each plate appearance combines the batter, the pitcher and the league by the odds-ratio method, the general form of Bill James's log5. Nothing nudges a game or a season toward a total. The averages come out right across many games, and any one game is free to be strange.</li>
+    <li><strong>Checked, ten thousand games at a time.</strong> A survey plays 10,000 games and checks 26 figures, from the strikeout rate to slugging, each against a band around the major leagues' recent seasons. Every one lands in its band.</li>
+    <li><strong>A seed for every game.</strong> Every random number is drawn with ChaCha20, a stream cipher at its full twenty rounds. A game's seed plays the same game every time, on every computer: tell a friend "seed 2026" and they hear the same call. A game left to chance takes its seed from the clock.</li>
+    <li><strong>Mixed clubs.</strong> As on Ghost Boat's crews, anyone plays any position. The game has no notion of a player's sex, and no rating or chance depends on one.</li>
+  </ul>
+</section>
+
+<section class="window" id="records" aria-labelledby="records-h">
+  <h2 id="records-h">Out of the park</h2>
+  <p><code>nightgame --records DIR</code> plays a game and writes both clubs' records in formats that outlive the game: CSV for a spreadsheet, a Markdown page for each club, the same page in gemtext for a Gemini capsule, and a sheet of baseball cards in HTML, front beside back, that prints at card size and needs no network. These are the game's own files from seed 2026, as it wrote them:</p>
+  <dl class="papers">
+    <dt><a href="{{ '/records/cards-cal.html' | relative_url }}">Comets' cards</a> · <a href="{{ '/records/cards-mer.html' | relative_url }}">Riveters' cards</a></dt>
+    <dd>a card for every player, ready to print and cut out</dd>
+    <dt><a href="{{ '/records/club-cal.md' | relative_url }}">club-cal.md</a> · <a href="{{ '/records/club-mer.md' | relative_url }}">club-mer.md</a></dt>
+    <dd>each club's roster and records, in Markdown</dd>
+    <dt><a href="{{ '/records/club-cal.gmi' | relative_url }}">club-cal.gmi</a> · <a href="{{ '/records/club-mer.gmi' | relative_url }}">club-mer.gmi</a></dt>
+    <dd>the same pages in gemtext</dd>
+    <dt><a href="{{ '/records/batting.csv' | relative_url }}">batting.csv</a> · <a href="{{ '/records/pitching.csv' | relative_url }}">pitching.csv</a> · <a href="{{ '/records/players.csv' | relative_url }}">players.csv</a> · <a href="{{ '/records/clubs.csv' | relative_url }}">clubs.csv</a></dt>
+    <dd>the data, as RFC 4180 CSV</dd>
+  </dl>
+</section>
+
+<section class="window" aria-labelledby="terminal">
+  <h2 id="terminal">Any terminal</h2>
+  <p>Night Game wears Under the Lights by default: a night sky's navy, chalk-line white, infield dirt and outfield grass. <kbd>T</kbd> opens 38 colour themes, the ones all our games share: Ghost Boat's fleet colours, light themes for a bright room, and the terminals and home computers you grew up on. In 256 colours each theme keeps its contrast, and the two clubs never share a colour. Nerd Font icons are an option, off until you turn them on.</p>
+  {% include shot.html name="box-light" %}
+  {% include shot.html name="webcast-retro" %}
+  <p>Every choice is kept for later games, on the <kbd>q</kbd> menu's Options page or by its own key. The keys are Ghost Boat's, as in every game on Ghost OS: no vim keys, <kbd>M</kbd> lists every action, <kbd>?</kbd> lists the orders, <kbd>F1</kbd> opens the manual.</p>
+  {% include shot.html name="options" %}
+  {% include shot.html name="help" %}
+</section>
+
+<section class="window" aria-labelledby="ear">
+  <h2 id="ear">By ear</h2>
+  <p>Baseball has been a game people listen to for a hundred years. <code>nightgame --screen-reader</code> draws no screen: it prints the call a line at a time, for your own screen reader, and takes your orders at a plain prompt. The start of seed 2026, as the game says it:</p>
+  {% include screens/reader.html %}
+  <p>In the full screen, <kbd>s</kbd> turns on the computer's own voice, on Linux and on a Mac, and the call waits for it. <a href="{{ '/accessibility.html' | relative_url }}">Accessibility</a> says what works today and what does not.</p>
+</section>
+
+<section class="window" aria-labelledby="gate">
+  <h2 id="gate">At the gate</h2>
+  <p>In plain words: Night Game is in development, and not yet for sale. It will not be sold before Ghost Boat is finished. Its terms say what you may do with it: read and build the source, change your own copy, and share mods and fan works. <a href="{{ '/roadmap.html' | relative_url }}">The roadmap</a> shows what it does now and what comes next: a front office, a whole league, and its seasons. Write to <a href="mailto:command@ghost-boat.net">command@ghost-boat.net</a>.</p>
+</section>
+
+<section class="window" aria-labelledby="papers">
+  <h2 id="papers">Papers in the press box</h2>
+  <dl class="papers">
+    <dt><a href="{{ '/manual.html' | relative_url }}">The manual</a></dt>
+    <dd>every flag, key and order, as the game shows it on <kbd>F1</kbd></dd>
+    <dt><a href="{{ '/roadmap.html' | relative_url }}">The roadmap</a></dt>
+    <dd>what is in the game now, what play-testers have, and what comes next</dd>
+    <dt><a href="{{ '/accessibility.html' | relative_url }}">Accessibility</a></dt>
+    <dd>what works today for players who listen rather than look, and what does not</dd>
+    <dt><a href="{{ '/licence.html' | relative_url }}">Terms of issue</a></dt>
+    <dd>what you may do with the game, its source and its files</dd>
+  </dl>
+</section>
+
+<section class="window" aria-labelledby="ghostboat">
+  <h2 id="ghostboat">Ghost Boat</h2>
+  <p>If you like our games, check out <a href="https://ghost-boat.com">Ghost Boat</a>!</p>
+</section>
